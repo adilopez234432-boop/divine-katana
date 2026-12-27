@@ -5,7 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o divine_katana_movesets.zip
+      - name: Unzip the newest version
+        run: |
+          best=$(for f in divine_katana_movesets*.zip; do
+            echo "$(unzip -p "$f" gradle.properties | grep mod_version | cut -d= -f2) $f"
+          done | sort -V | tail -n 1 | cut -d' ' -f2-)
+          echo "Building from: $best"
+          unzip -o "$best"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
