@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "divinekatana",
+  "version": "${version}",
+  "name": "Divine Katana",
+  "description": "A celestial relic with Angel, Demon, and Archangel forms.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.divinekatana.DivineKatana"],
+    "client": ["com.example.divinekatana.DivineKatanaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

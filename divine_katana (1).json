@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "S",
+    "B"
+  ],
+  "key": {
+    "S": {
+      "item": "divinekatana:divine_stone"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "divinekatana:divine_katana",
+    "count": 1
+  }
+}
